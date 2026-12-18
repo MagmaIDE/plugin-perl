@@ -8,7 +8,6 @@
    :entry "main.janet"
    :languages ["perl"]
    :extensions {"perl" ["pl" "pm" "t"]}
-   :lsp {"perl" {:markers ["Makefile.PL" "Build.PL" "cpanfile"] :single-file true}}
    :toolchain {:id "perl.toolchain"
                :language "perl"
                :detect ["Makefile.PL" "Build.PL" "cpanfile"]

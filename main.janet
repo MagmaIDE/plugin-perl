@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "perl" "treesitter")
-(semantic/register-provider "perl" "lsp")
-
 # ── Fallback highlighting ────────────────────────────────────────────────────
 
 (syntax/define-rules "perl"
@@ -32,8 +30,6 @@
             (option/set-local "indent-width" width))})
 
 # ── Formatting ───────────────────────────────────────────────────────────────
-
-(formatter/register "perl" {:command "perltidy" :args @["-st" "-se"]})
 
 # ── Perl IDE commands ────────────────────────────────────────────────────────
 
@@ -65,3 +61,5 @@
 
 (keymap/set "space c r" "perl-run-current-file" :perl-mode)
 (keymap/set "space c c" "perl-check-syntax" :perl-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
